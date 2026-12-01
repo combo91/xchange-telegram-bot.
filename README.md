@@ -1,2 +1,0 @@
-# xchange-telegram-bot.
-Xchange
